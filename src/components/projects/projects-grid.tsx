@@ -34,7 +34,7 @@ export function ProjectsGrid() {
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: index * 0.1 }}
-                        className="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900"
+                        className="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-secondary border border-border"
                     >
                         <Link href={project.title === "Reloved" ? "/projects/reloved" : "#"} className="block w-full h-full relative cursor-pointer">
                             {/* Background Image */}
@@ -42,12 +42,12 @@ export function ProjectsGrid() {
                                 src={project.image}
                                 alt={project.title}
                                 fill
-                                className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-40"
+                                className="object-cover transition-transform duration-700 group-hover:scale-105"
                             />
 
                             {/* Hover "Case" Badge */}
                             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none z-10">
-                                <div className="w-24 h-24 rounded-full bg-[#1a1a1a]/80 backdrop-blur-sm flex items-center justify-center text-white text-sm font-medium border border-white/10">
+                                <div className="w-24 h-24 rounded-full bg-background/80 backdrop-blur-sm flex items-center justify-center text-foreground text-sm font-medium border border-border">
                                     Case
                                 </div>
                             </div>
@@ -58,7 +58,7 @@ export function ProjectsGrid() {
                                     {project.title}
                                 </h3>
 
-                                <p className="text-gray-300 text-lg mb-6 max-w-md translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                <p className="text-gray-200 text-lg mb-6 max-w-md translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
                                     {project.description}
                                 </p>
 
@@ -66,7 +66,7 @@ export function ProjectsGrid() {
                                     {project.tags.map((tag, i) => (
                                         <span
                                             key={i}
-                                            className="px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-sm text-gray-200 border border-white/5"
+                                            className="px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-sm text-white border border-white/10"
                                         >
                                             {tag}
                                         </span>

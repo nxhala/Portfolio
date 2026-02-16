@@ -26,8 +26,8 @@ export function Projects() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
             >
-                <h2 className="text-4xl md:text-5xl font-semibold text-white mb-6">Projects</h2>
-                <p className="text-gray-400 max-w-2xl mb-12">
+                <h2 className="text-4xl md:text-5xl font-semibold text-foreground mb-6">Projects</h2>
+                <p className="text-muted-foreground max-w-2xl mb-12">
                     My work focuses on understanding users, simplifying flows, and creating meaningful digital experiences.
                 </p>
 
@@ -39,7 +39,7 @@ export function Projects() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.2 }}
-                            className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white/5"
+                            className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border"
                         >
                             <Image
                                 src={project.image}

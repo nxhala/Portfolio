@@ -3,8 +3,23 @@
 @theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
 
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
@@ -34,12 +49,51 @@
   }
 }
 
-:root {
-  --background: #0A0A0A;
-  --foreground: #FFFFFF;
-  --muted: #A1A1A1;
-  --accent: #FF5722;
-  --radius: 0.5rem;
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #0A0A0A;
+    --card: #ffffff;
+    --card-foreground: #0A0A0A;
+    --popover: #ffffff;
+    --popover-foreground: #0A0A0A;
+    --primary: #FF5722;
+    --primary-foreground: #ffffff;
+    --secondary: #f4f4f5;
+    --secondary-foreground: #18181b;
+    --muted: #f4f4f5;
+    --muted-foreground: #71717a;
+    --accent: #f4f4f5;
+    --accent-foreground: #18181b;
+    --destructive: #ef4444;
+    --destructive-foreground: #fafafa;
+    --border: #e4e4e7;
+    --input: #e4e4e7;
+    --ring: #FF5722;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: #0A0A0A;
+    --foreground: #ffffff;
+    --card: #0A0A0A;
+    --card-foreground: #ffffff;
+    --popover: #0A0A0A;
+    --popover-foreground: #ffffff;
+    --primary: #FF5722;
+    --primary-foreground: #ffffff;
+    --secondary: #27272a;
+    --secondary-foreground: #fafafa;
+    --muted: #27272a;
+    --muted-foreground: #a1a1aa;
+    --accent: #27272a;
+    --accent-foreground: #fafafa;
+    --destructive: #7f1d1d;
+    --destructive-foreground: #fafafa;
+    --border: #27272a;
+    --input: #27272a;
+    --ring: #d33c14;
+  }
 }
 
 /* Custom utilities */
